@@ -21,3 +21,5 @@ jobs:
         run: npm run verify
       - name: Run unit & integration tests
         run: npm test
+      - name: Run Python adapter tests
+        run: python3 -m unittest discover -s python -p "test_*.py"
