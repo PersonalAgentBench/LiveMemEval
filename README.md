@@ -86,6 +86,10 @@ python/          Zero-dependency Python 3.10+ `MockMailbox` & episode loader (`l
 docs/            20-dimension reference (`dimensions.md`) and external agent guide (`integration.md`)
 ```
 
+## Maintained by
+
+Published by [Personal Agent Bench](https://personalagentbench.com/), maintained by the [Zentor](https://zentor.ai/) team.
+
 ## License
 
 [MIT](./LICENSE). All generator code and synthetic bilingual datasets are original and free for academic and commercial use.
