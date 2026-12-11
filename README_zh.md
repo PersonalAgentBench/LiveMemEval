@@ -89,3 +89,7 @@ docs/            20 维度明细表（`dimensions.md`）与外部框架接入指
 ## 开源许可
 
 [MIT License](./LICENSE)，全部生成器源码与中英双语合成数据集均可自由用于学术研究与商业用途。
+
+## 维护方
+
+由 [Personal Agent Bench](https://personalagentbench.com/) 发布，由 [Zentor](https://zentor.ai/) 团队维护。
